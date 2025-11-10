@@ -1,0 +1,12 @@
+h1{
+    color: rgb(229, 255, 127);
+    background-color: rgb(5, 166, 194);
+    size: 2px;
+}
+h4{
+    color: brown;
+    background-color: rgb(235, 223, 223);
+}
+button{
+    background-color: chartreuse;
+}
